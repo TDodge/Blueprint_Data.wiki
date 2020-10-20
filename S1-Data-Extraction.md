@@ -75,7 +75,15 @@ The python script that uses a loop to store all S-1s from the above API can be f
 After successfully storing .html file links to the S-1 forms, the next step is to build a data extraction program in Python that crawls these .html links saved in the 's1_api' table in the edgar.sqlite file (found here: https://github.com/TDodge/Blueprint_Data/tree/main/s1) and extracts the relevant financial statement data
 
 **Steps**
-1. Extract random sample of 100 S-1 forms in .html format
+1. Extract random sample of 100 S-1 forms in .html format from database
+
+~~~ SQL
+select linkToFilingDetails
+from s1_api
+where filedAt >= '2010-10-01'
+order by RANDOM()
+limit 100;
+~~~
 
 2. Use Google Chrome developer tools to inspect .html file in browser to find consistent CSS tags in the files that can be used for data extraction
 
