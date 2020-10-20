@@ -91,7 +91,7 @@ After completing the previous items, the next step is to build a data extraction
 
 8. With the extract financial data stored in a database in a usable format, it is now time for analysis!
 
-_Resources_
+## Resources
 - https://www.youtube.com/watch?v=UAOg6N85WGc&ab_channel=PythonicAccountant
 - https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_dict.html
 - https://sec-api.io/sandbox - Updated list of all S-1 filings w/ links
