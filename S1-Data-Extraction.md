@@ -29,6 +29,7 @@ _S-1 File Extraction_
 
 The Scrapy program used to extract details from the SEC website and store them in a database can be found here: https://github.com/TDodge/Blueprint_Data/tree/main/s1
 
+
 **2) 3rd Party API: https://sec-api.io/**
 
 _Description_
