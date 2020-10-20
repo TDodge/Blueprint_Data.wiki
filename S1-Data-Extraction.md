@@ -25,6 +25,9 @@ _Fields_
 * **_company_link_** - Provides a link to SEC company pages that contains company description and a repository of all forms filed by the company
 * **_filing_date_** - Date the form was filed
 
+_S-1 File Extraction_
+The Scrapy program used to extract details from the SEC website and store them in a database can be found here: https://github.com/TDodge/Blueprint_Data/tree/main/s1
+
 **2) 3rd Party API: https://sec-api.io/**
 
 _Description_
@@ -60,6 +63,9 @@ _Fields_
          "sic":"3442 Metal Doors, Sash, Frames, Moldings &amp; Trim"
       }
 ~~~
+
+_S-1 File Extraction_
+The python script that uses a loop to store all S-1s from the above API can be found here: https://github.com/TDodge/Blueprint_Data/blob/main/s1_api.py
 
 ## Data Extraction
 
