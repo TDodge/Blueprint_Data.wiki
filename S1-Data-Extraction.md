@@ -26,6 +26,7 @@ _Fields_
 * **_filing_date_** - Date the form was filed
 
 _S-1 File Extraction_
+
 The Scrapy program used to extract details from the SEC website and store them in a database can be found here: https://github.com/TDodge/Blueprint_Data/tree/main/s1
 
 **2) 3rd Party API: https://sec-api.io/**
@@ -65,6 +66,7 @@ _Fields_
 ~~~
 
 _S-1 File Extraction_
+
 The python script that uses a loop to store all S-1s from the above API can be found here: https://github.com/TDodge/Blueprint_Data/blob/main/s1_api.py
 
 ## Data Extraction
