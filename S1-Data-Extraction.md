@@ -110,5 +110,6 @@ limit 100;
 - https://sec-api.io/sandbox - Updated list of all S-1 filings w/ links
 - http://rankandfiled.com/ - Visualizations and data exports from SEC filings
 - https://pypi.org/project/sec-edgar-downloader/
+- https://www.youtube.com/watch?v=4zE9HjPIqC4&t=1352s&ab_channel=SigmaCoding (Go to 29:00 for .html table parsing)
 
 
