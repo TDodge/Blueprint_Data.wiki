@@ -87,7 +87,11 @@ limit 100;
 
 2. Use Google Chrome developer tools to inspect .html file in browser to find consistent CSS tags in the files that can be used for data extraction
 
-3. Use Scrapy Shell to test extraction code (XPath seems to be the best parsing method based on initial research due to its ability to handle text fields in tags)
+> It appears that for .html files with a "Table of Contents" containing links to each section of the document, there is a `<b>...</b>` tag that contains the text "CONSOLIDATED FINANCIAL DATA". This tag denotes the portion of the S-1 form that contains the financial statement tables we are looking to extract data from
+
+> The goal is to extract the `<table>...</table>` tags that exist between the "CONSOLIDATED FINANCIAL DATA" `<b>...</b>` tag and the `<b>...</b>` tag that contains the Header for the following section of the document, which appears to be "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS" based on initial analysis.
+
+3. Use Scrapy Shell to test and build extraction code that successfully extracts the desired `<table>...</table>` tags
 
 4. Once the program successfully extracts the financial statement html tables, run the script on the random sample of 100 S-1 forms and evaluate success rate
 
