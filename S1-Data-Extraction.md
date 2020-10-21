@@ -74,8 +74,9 @@ The python script that uses a loop to store all S-1s from the above API can be f
 
 After successfully storing .html file links to the S-1 forms, the next step is to build a data extraction program in Python that crawls these .html links saved in the 's1_api' table in the edgar.sqlite file (found here: https://github.com/TDodge/Blueprint_Data/tree/main/s1) and extracts the relevant financial statement data
 
-**Steps**
-_**1. Extract random sample of 100 S-1 forms in .html format from database**_
+### Steps
+
+**1. Extract random sample of 100 S-1 forms in .html format from database**
 
 ~~~ SQL
 select linkToFilingDetails
@@ -91,17 +92,17 @@ limit 100;
 
 * The goal is to extract the `<table>...</table>` tags that exist between the "CONSOLIDATED FINANCIAL DATA" `<b>...</b>` tag and the `<b>...</b>` tag that contains the Header for the following section of the document, which appears to be "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS" based on initial analysis.
 
-3. Use Scrapy Shell to test and build extraction code that successfully extracts the desired `<table>...</table>` tags
+**3. Use Scrapy Shell to test and build extraction code that successfully extracts the desired `<table>...</table>` tags**
 
-4. Once the program successfully extracts the financial statement html tables, run the script on the random sample of 100 S-1 forms and evaluate success rate
+**4. Once the program successfully extracts the financial statement html tables, run the script on the random sample of 100 S-1 forms and evaluate success rate**
 
-5. With a method to extract financial statement tables from the S-1 forms, the next step is to get these html tables into a usable form that can be stored in a database. Our first attempt to do this will be to load the html tables into a pandas dataframe
+**5. With a method to extract financial statement tables from the S-1 forms, the next step is to get these html tables into a usable form that can be stored in a database. Our first attempt to do this will be to load the html tables into a pandas dataframe**
 
-6. Next step will be to build code that effectively transforms the html tables into a clean dataframe, which may take significant manual effort as tables are not uniform across S-1 forms (i.e. different time ranges, line items included and units of measurement) 
+**6. Next step will be to build code that effectively transforms the html tables into a clean dataframe, which may take significant manual effort as tables are not uniform across S-1 forms (i.e. different time ranges, line items included and units of measurement) **
 
-7. Once the data is in a clean pandas dataframe, we will need to determine the best way to store this information in a database. The most effective solution may be to transform the dataframes into dictionaries, but this is still TBD
+**7. Once the data is in a clean pandas dataframe, we will need to determine the best way to store this information in a database. The most effective solution may be to transform the dataframes into dictionaries, but this is still TBD**
 
-8. With the extract financial data stored in a database in a usable format, it is now time for analysis!
+**8. With the extract financial data stored in a database in a usable format, it is now time for analysis!**
 
 ## Resources
 - https://www.youtube.com/watch?v=UAOg6N85WGc&ab_channel=PythonicAccountant
