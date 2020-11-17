@@ -1,10 +1,10 @@
-Welcome to the BikeProject Wiki! 
+Welcome to the Blueprint Wiki! 
 
 To quickly navigate to different sections of the Wiki, use the sidebar links to the right -> 
 
 ## Intro
 
-Utilizing the troves of available data today can add tremendous value to businesses in virtually any industry, but building an efficient data operation has become increasingly complex and expensive. 
+The business value of . Building an efficient data operation has become increasingly complex and expensive. 
 
 Our mission is to build a repeatable framework for extracting valuable insights from disparate datasets that is efficient and cost-effective. We believe that executing on this objective will yield tremendous value for various potential customer segments.
 
