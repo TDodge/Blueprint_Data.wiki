@@ -12,7 +12,7 @@ The aim of Blueprint is to provide small and mid-size private equity funds the f
 
 ## Framework
 
-**Sourcing**
+**Data Sourcing**
 
 _A deep understanding of the data market from a cost and availability perspective. Also, the ability to effectively vet data assets to determine their value for specific use cases._
 
