@@ -14,13 +14,13 @@ The aim of Blueprint is to provide small and mid-size private equity funds the f
 
 **Sourcing**
 
-A deep understanding of the data market from a cost and availability perspective. Also, the ability to effectively vet data assets to determine their value for specific use cases.
+_A deep understanding of the data market from a cost and availability perspective. Also, the ability to effectively vet data assets to determine their value for specific use cases._
 
 Blueprint has compiled an extensive internal database of both public data sets and those provided by vendors. We also have extensive domain knowledge via experience on data teams at top funds and an extensive network of operators in the data vendor space. As a result of this expertise, we can effectively vet data assets and surface those most relevant to each client's objectives.
 
 **Data Integration**
 
-The ability to ingest data from disparate sources in a variety of formats and store it in a cohesive data analysis environment.
+_The ability to ingest data from disparate sources in a variety of formats and store it in a cohesive data analysis environment._
 
 Blueprint has cultivated a talented team of off-shore data engineers who have a proven track record of successfully executing high value client engagements. Having a reliable and experienced off-shore engineering team allows Blueprint to extract data from various locations in multiple formats and transform it into a unified structure ready for analysis. This is a vital and technical task that many funds currently don't have the personnel to execute and is expensive to acquire.
 
