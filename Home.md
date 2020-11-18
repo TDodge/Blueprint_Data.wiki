@@ -20,9 +20,9 @@ Blueprint has compiled an extensive internal database of both public data sets a
 
 **Data Integration**
 
-The ability to ingest data from disparate sources in a variety of formats and store it in a data analysis environment.
+The ability to ingest data from disparate sources in a variety of formats and store it in a cohesive data analysis environment.
 
-Blueprint has cultivated a talented team of off-shore data engineers who have a proven track record of successfully executing high value client engagements. Having a reliable and experienced off-shore engineering team allows Blueprint to extract data from various locations in multiple formats and transform it into a database structure ready for analysis. This is a vital and technical task that many funds currently don't have the personnel to execute and is expensive to acquire.
+Blueprint has cultivated a talented team of off-shore data engineers who have a proven track record of successfully executing high value client engagements. Having a reliable and experienced off-shore engineering team allows Blueprint to extract data from various locations in multiple formats and transform it into a unified structure ready for analysis. This is a vital and technical task that many funds currently don't have the personnel to execute and is expensive to acquire.
 
 **Actionable Insights**
 
