@@ -8,8 +8,8 @@ An increasing number of PE & VC firms are incorporating external data into their
 
 For small to mid-size investment firms in the private markets, successfully executing the mandate of becoming "data-driven" is not a trivial task. The hedge fund model of building data teams with personnel costs in the millions is too much upfront cost and risk, relying solely on private market data providers is not differentiated nor nimble enough in today's climate and mobilizing a team of excel jockeys will not suffice in a world of APIs and databases.
 
-The aim of Blueprint is to provide small and mid-size private equity funds the full capabilities of a traditional hedge fund data team for a fraction of the cost. This will be accomplished using the framework below.
- 
+The aim of Blueprint is to provide small and mid-size private equity funds the full capabilities of a traditional hedge fund data team for a fraction of the cost. 
+
 ## Framework
 
 **Sourcing**
