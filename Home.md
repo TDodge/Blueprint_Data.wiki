@@ -10,7 +10,7 @@ _With the benefits of external data established, the question then becomes, how 
 
 For small to mid-size firms in the private markets, the answer to this question isn't obvious. The hedge fund model of building data teams with personnel costs in the millions is too much upfront cost and risk, and relying solely on private market data providers is not differentiated nor nimble enough in today's climate of data proliferation. 
 
-**The aim of Blueprint is to provide small and mid-size private equity funds the capabilities of a large data team for a fraction of the cost. **We believe that the approach outlined below will enable funds to utilize external data in a targeted and low-risk manner that will lead to successful outcomes.
+**The aim of Blueprint is to provide small and mid-size private equity funds the capabilities of a large data team for a fraction of the cost.** We believe that the approach outlined below will enable funds to utilize external data in a targeted and low-risk manner that will lead to successful outcomes.
  
 ## Framework
 
