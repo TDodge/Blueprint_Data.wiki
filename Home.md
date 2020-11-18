@@ -4,7 +4,7 @@ To quickly navigate to different sections of the Wiki, use the sidebar links to 
 
 ## Intro
 
-An increasing number of PE & VC firms are incorporating external data into their investment process to answer questions around market trends, company performance and consumer behavior. The firms that are able to extract actionable insights from the troves of available data in the marketplace have a significant competitive advantage over their peers and as a result, many LPs are now seeking funds with data capabilities. 
+An increasing number of PE & VC firms are incorporating external data into their investment process to answer questions around market trends, company performance and consumer behavior. The firms that are able to extract actionable insights from the troves of available data have a significant competitive advantage over their peers and as a result, many LPs are now seeking funds with data capabilities. 
 
 For small to mid-size firms in the private markets, successfully executing the mandate of becoming "data-driven" is not straightforward. The hedge fund model of building data teams with personnel costs in the millions is too much upfront cost and risk, relying solely on private market data providers is not differentiated nor nimble enough in today's climate of data proliferation and a team of excel jockeys will not suffice in a world of APIs and databases.
 
