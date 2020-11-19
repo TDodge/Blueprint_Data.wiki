@@ -40,16 +40,16 @@ _Data modeling and implementing ML / AI algorithms to extract actionable and pre
 
 **2)** Create Proof of Concept w/ S-1 Data & other public data sources
 
-3) Create prospect list
+**3)** Create prospect list
 
  - Form ADV filed with the SEC provides employee count and total AUM for every investment firm registered with the SEC
  - Links:
      - https://www.sec.gov/help/foiadocsinvafoiahtm.html
      - https://www.sec.gov/about/forms/formadv-part1a.pdf
 
-4) Create sales materials / slide presentation for intro meetings
+**4)** Create sales materials / slide presentation for intro meetings
 
-5) Outreach to targeted prospects 
+**5)** Outreach to targeted prospects 
 
 
 
