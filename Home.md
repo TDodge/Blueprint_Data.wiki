@@ -22,13 +22,35 @@ Blueprint has compiled an extensive internal database of both public data sets a
 
 _The ability to ingest data from disparate sources in a variety of formats and store it in a cohesive data analysis environment._
 
-Blueprint has cultivated a talented team of off-shore data engineers who have a proven track record of successfully executing high value client engagements. Having a reliable and experienced off-shore engineering team allows Blueprint to extract data from various locations in multiple formats and transform it into a unified structure ready for analysis. This is a vital and technical task that many funds currently don't have the personnel to execute and is expensive to acquire.
+Blueprint has cultivated a talented team of off-shore data engineers who have a proven track record of successfully executing high value client engagements. Having a reliable and experienced off-shore engineering team allows Blueprint to extract data from various locations in multiple formats and transform it into a unified structure ready for analysis. This is a vital and technical task that many funds currently don't have the personnel to execute and is expensive to hire for.
 
 **Actionable Insights**
 
-The 
+_Data modeling and implementing ML / AI algorithms to extract actionable and predictive insights from the data_
 
 ## Roadmap
+
+1) Build internal database of available data sources
+
+ - https://docs.google.com/spreadsheets/d/1I--ZPBLe-5yRQx0FgNcHlxzBUdkyN7JGPw31mz-uaGw/edit#gid=0
+ - Web scrape:
+     - https://alternativedata.org/data-providers/
+     - https://demyst.com/products
+     - https://faculty.sites.uci.edu/pjorion/files/2018/05/JPM-2017-MachineLearningInvestments.pdf
+
+2) Create Proof of Concept w/ S-1 Data & other public data sources
+
+3) Create prospect list
+
+ - Form ADV filed with the SEC provides employee count and total AUM for every investment firm registered with the SEC
+ - Links:
+     - https://www.sec.gov/help/foiadocsinvafoiahtm.html
+     - https://www.sec.gov/about/forms/formadv-part1a.pdf
+
+4) Create sales materials / slide presentation for intro meetings
+
+5) Outreach to targeted prospects 
+
 
 
 
