@@ -30,7 +30,7 @@ _Data modeling and implementing ML / AI algorithms to extract actionable and pre
 
 ## Roadmap
 
-1) Build internal database of available data sources
+**1)** Build internal database of available data sources
 
  - https://docs.google.com/spreadsheets/d/1I--ZPBLe-5yRQx0FgNcHlxzBUdkyN7JGPw31mz-uaGw/edit#gid=0
  - Web scrape:
@@ -38,7 +38,7 @@ _Data modeling and implementing ML / AI algorithms to extract actionable and pre
      - https://demyst.com/products
      - https://faculty.sites.uci.edu/pjorion/files/2018/05/JPM-2017-MachineLearningInvestments.pdf
 
-2) Create Proof of Concept w/ S-1 Data & other public data sources
+**2)** Create Proof of Concept w/ S-1 Data & other public data sources
 
 3) Create prospect list
 
