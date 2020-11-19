@@ -46,6 +46,7 @@ _Data modeling and implementing ML / AI algorithms to extract actionable and pre
  - Links:
      - https://www.sec.gov/help/foiadocsinvafoiahtm.html
      - https://www.sec.gov/about/forms/formadv-part1a.pdf
+     - Full datatset in XML format: https://adviserinfo.sec.gov/compilation
 
 **4)** Create sales materials / slide presentation for intro meetings
 
